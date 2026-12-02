@@ -1,0 +1,17 @@
+/* "One last step" pop-up (NID + address) */
+.info-overlay{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:#000000b8;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.info-card{width:min(460px,100%);max-height:92vh;overflow:auto;padding:28px;border-radius:22px;color:var(--foam);
+  background:linear-gradient(180deg,#0b4a57f5,#04202afa);border:1px solid #eaf6f433;box-shadow:0 30px 80px #000000a6}
+.info-card h2{font-family:var(--head);font-size:1.6rem;line-height:1.1}
+.info-lead{color:#d4ecea;margin:8px 0 6px;font-size:.95rem}
+.info-err{background:#e5484d26;border:1px solid #e5484d99;padding:9px 14px;border-radius:12px;margin:12px 0 0;font-size:.92rem}
+.info-card label{display:block;font-size:.85rem;color:var(--muted);margin:16px 0 6px}
+.info-card label span{opacity:.7}
+.info-card input,.info-card textarea{width:100%;padding:12px 14px;border-radius:14px;border:1px solid #eaf6f42e;background:#ffffff0f;color:var(--foam);font:inherit;resize:vertical;transition:border-color .2s,box-shadow .2s}
+.info-card input:hover,.info-card textarea:hover{border-color:#18b5a6a6}
+.info-card input:focus,.info-card textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px #18b5a640}
+.info-actions{display:grid;gap:10px;margin-top:22px}
+.info-go{padding:14px;border:0;border-radius:14px;background:var(--teal);color:#04202a;font:700 1rem var(--body);cursor:pointer;transition:background .2s}
+.info-go:hover{background:var(--sand)}
+.info-cancel{padding:10px;border:0;background:none;color:var(--muted);font:inherit;cursor:pointer}
+.info-cancel:hover{color:var(--sand)}
