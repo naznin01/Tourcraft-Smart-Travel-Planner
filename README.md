@@ -7,7 +7,7 @@ packages or build a custom plan within their budget; admins manage all data from
 ## 🌐 Live Demo
 **Live site:** https://tourcraft.alwaysdata.net
 
-**Demo accounts:** Admin – `admin@tourcraft.com` / *(your admin password)* · Customer – `lina@gmail.com` / *(password)*
+**Demo accounts:** Admin – `admin@tourcraft.com` / *(admin password)* · Customer – `lina@gmail.com` / *(password)*
 
 > Course project – group of 2: **Fahmida Naznin Lina** and **Irin Sultana Urmi** (see [CONTRIBUTIONS.md](CONTRIBUTIONS.md)).
 
