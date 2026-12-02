@@ -1,0 +1,36 @@
+.wrap{max-width:1100px;margin:0 auto;padding:48px 24px 72px;width:100%;flex:1}
+.wrap h1{font-family:var(--head);font-size:clamp(2rem,5vw,3rem);line-height:1.1}
+.wrap h2{font-family:var(--head);font-size:1.3rem;color:var(--sand);margin:22px 0 8px}
+.muted{color:var(--muted);font-size:.92rem}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn-sm{padding:8px 18px;font-size:.9rem}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 32px}
+.filters input,.filters select,.book input{padding:11px 16px;border-radius:12px;border:1px solid #eaf6f42e;background:#ffffff0f;color:var(--foam);font:inherit}
+.filters input{flex:1;min-width:210px}
+.filters option{color:#04202a}
+.filters input:focus,.filters select:focus,.book input:focus{outline:none;border-color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
+.card{background:var(--sea);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #eaf6f41a;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card-img{height:150px;position:relative;background:linear-gradient(135deg,#18b5a6,#0b4a57) center/cover}
+.badge{position:absolute;top:12px;right:12px;background:var(--sand);color:var(--deep);font-weight:700;font-size:.8rem;padding:4px 12px;border-radius:999px}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-family:var(--head);font-size:1.2rem}
+.price{font-family:var(--head);font-size:1.4rem;color:var(--sand)}
+.price s{color:var(--muted);font-size:.95rem;margin-right:6px}
+.card .btn{margin-top:auto;text-align:center}
+.flash{background:#18b5a626;border:1px solid #18b5a680;padding:12px 18px;border-radius:12px;margin:18px 0}
+.flash.error{background:#e5484d26;border-color:#e5484d99}
+.detail{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;margin-top:24px}
+.box{background:var(--sea);border-radius:18px;padding:26px}
+.box ul{padding-left:20px;margin:6px 0}
+.book label{display:block;margin:14px 0 6px;color:var(--muted);font-size:.88rem}
+.book input{width:100%}
+.book .btn{width:100%;margin-top:20px}
+.table-scroll{overflow-x:auto;margin-top:20px}
+table.trips{width:100%;border-collapse:collapse;min-width:640px}
+table.trips th,table.trips td{text-align:left;padding:12px;border-bottom:1px solid #eaf6f41a}
+table.trips th{color:var(--muted);font-weight:500;font-size:.85rem}
+.st-CONFIRMED{color:var(--teal);font-weight:700}
+.st-CANCELLED{color:#ff8a8a;font-weight:700}
+@media (max-width:760px){.detail{grid-template-columns:1fr}}
